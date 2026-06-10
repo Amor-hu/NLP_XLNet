@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Conda
+conda-meta/
+history
+*.tar.bz2
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PyCharm
+.idea_modules/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Model files (太大，不应该上传)
+*.bin
+*.pt
+*.pth
+*.ckpt
+saved_models/
+models--*/
+
+# Dataset (IMDB 数据集太大，不上传)
+XLNet/aclImdb/
+*.feat
+XLNet/aclImdb/test/*.txt
+XLNet/aclImdb/train/*.txt
+XLNet/aclImdb/unsup/*.txt
+
+# Logs and outputs
+*.log
+training_history.png
+confusion_matrix.png
+*.csv
+
+# Temporary files
+*.tmp
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
